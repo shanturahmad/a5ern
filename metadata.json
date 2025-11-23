@@ -1,0 +1,5 @@
+{
+  "name": "Member Search Portal",
+  "description": "A simple and clean web application to upload a CSV or JSON file of member data and search for individuals by name. The results are displayed in a modern, card-style layout.",
+  "requestFramePermissions": []
+}
